@@ -1,0 +1,6 @@
+sample_vault/.ai-workbench/
+__pycache__/
+tests/__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
