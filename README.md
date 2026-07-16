@@ -2,6 +2,8 @@
 
 这是一个可直接运行的本地 CLI：它先用紧凑索引找到少量候选笔记，再只读取候选原文，最后回答项目问题并列出来源。
 
+> **English summary:** An offline, isolated Obsidian indexing and source-grounded project Q&A CLI.
+
 项目来源：[抖音视频 7659728689983384442](https://www.douyin.com/video/7659728689983384442)。实现遵循研究文档中的核心判断：稳定分类、机器可读项目索引、版本化结论、少量候选检索和按需读取。与 Obsidian 产品、视频内容和本地原创代码的边界见 [ATTRIBUTION.md](./ATTRIBUTION.md)。
 
 ## 安全边界
